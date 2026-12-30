@@ -1,0 +1,48 @@
+# Rust
+/target
+**/target
+
+# Node
+node_modules
+dist
+.vite
+
+# Tauri
+app/src-tauri/gen/schemas
+
+# Android build state (Gradle/Kotlin caches and logs carry local paths)
+.gradle
+.kotlin
+*.log
+local.properties
+
+# Signing keys and secrets — never commit these
+*.jks
+*.keystore
+*.p12
+*.key
+*.pem
+*.mobileprovision
+key.properties
+keystore.properties
+.env
+.env.*
+
+# Local data
+*.db
+*.db-shm
+*.db-wal
+
+# Local two-instance test data
+.dev/
+
+# Nix
+.direnv
+
+# Editors and OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+

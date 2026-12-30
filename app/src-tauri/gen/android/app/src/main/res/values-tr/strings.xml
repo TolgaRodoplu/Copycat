@@ -1,0 +1,30 @@
+<resources>
+    <!-- Turkish. Android picks it when the phone is set to Turkish. -->
+    <string name="sync_channel">"Arka planda eşitleme"</string>
+    <string name="sync_running">"Copycat eşitliyor"</string>
+    <string name="sync_stop">"Durdur"</string>
+    <string name="sync_open">"Aç"</string>
+    <string name="sync_tap_to_send">"Panonuzu göndermek için dokunun"</string>
+    <string name="send_clipboard">"Panoyu gönder"</string>
+    <string name="send_empty">"Panonuz boş"</string>
+    <string name="send_unreadable">"Copycat panoyu okuyamadı"</string>
+    <string name="send_sensitive">"Gönderilmedi: uygulama bunu hassas olarak işaretledi"</string>
+    <string name="send_paused">"Gönderilmedi: eşitleme duraklatıldı"</string>
+    <string name="send_nothing_new">"Gönderilecek yeni bir şey yok"</string>
+    <string name="send_no_device">"Erişilebilir cihaz yok, geçmişte tutuldu"</string>
+    <plurals name="send_sent">
+        <item quantity="one">"%1$d cihaza gönderildi"</item>
+        <item quantity="other">"%1$d cihaza gönderildi"</item>
+    </plurals>
+    <string name="menu_works">"Copycat menünüzde"</string>
+    <string name="tile_added">"Hızlı Ayarlar'a eklendi"</string>
+    <string name="tile_already">"Zaten Hızlı Ayarlar'da"</string>
+    <string name="join_channel">"Katılma istekleri"</string>
+    <string name="join_title">"%1$s katılmak istiyor"</string>
+    <string name="join_title_member">"%1$s zaten grubunuzda"</string>
+    <string name="join_title_own">"Kelimeleri %1$s ile karşılaştırın"</string>
+    <string name="join_words">"Yalnızca diğer ekranda da %1$s görünüyorsa onaylayın."</string>
+    <string name="join_approve">"Onayla"</string>
+    <string name="join_deny">"Reddet"</string>
+    <string name="join_gone">"Bu istek artık beklemiyor"</string>
+</resources>

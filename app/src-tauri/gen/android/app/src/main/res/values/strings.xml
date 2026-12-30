@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">"Copycat"</string>
+    <string name="main_activity_title">"Copycat"</string>
+    <string name="sync_channel">"Background sync"</string>
+    <string name="sync_running">"Copycat is syncing"</string>
+    <string name="sync_stop">"Stop"</string>
+    <string name="sync_open">"Open"</string>
+    <string name="sync_tap_to_send">"Tap to send your clipboard"</string>
+    <string name="send_clipboard">"Send clipboard"</string>
+    <string name="send_empty">"Your clipboard is empty"</string>
+    <string name="send_unreadable">"Copycat could not read the clipboard"</string>
+    <string name="send_sensitive">"Not sent: the app marked it sensitive"</string>
+    <string name="send_paused">"Not sent: syncing is paused"</string>
+    <string name="send_nothing_new">"Nothing new to send"</string>
+    <string name="send_no_device">"No device in reach, kept in history"</string>
+    <plurals name="send_sent">
+        <item quantity="one">"Sent to %1$d device"</item>
+        <item quantity="other">"Sent to %1$d devices"</item>
+    </plurals>
+    <string name="menu_works">"Copycat is in your menu"</string>
+    <string name="tile_added">"Added to Quick Settings"</string>
+    <string name="tile_already">"Already in Quick Settings"</string>
+    <string name="join_channel">"Join requests"</string>
+    <string name="join_title">"%1$s wants to join"</string>
+    <string name="join_title_member">"%1$s is already in your group"</string>
+    <string name="join_title_own">"Check the words with %1$s"</string>
+    <string name="join_words">"Approve only if %1$s also shows on the other screen."</string>
+    <string name="join_approve">"Approve"</string>
+    <string name="join_deny">"Deny"</string>
+    <string name="join_gone">"That request is no longer waiting"</string>
+</resources>

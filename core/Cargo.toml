@@ -1,0 +1,68 @@
+[package]
+name = "copycat-core"
+description = "Platform-agnostic core for Copycat: identity, discovery, transport, store."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+log.workspace = true
+
+# identity + fingerprint
+ed25519-dalek = "3"
+getrandom = "0.4"
+blake3 = "1"
+hmac = "0.13"
+sha2 = "0.11"
+rcgen = { version = "0.14", features = ["crypto", "pem"] }
+
+# store
+rusqlite = { version = "0.44", features = ["bundled"] }
+
+# discovery
+mdns-sd = "0.21"
+
+# transport
+# rustls comes through quinn, so the verifier can never be built against a
+# different version than the one quinn negotiates with.
+quinn = "0.11"
+gethostname = "1.1.0"
+
+# Desktop clipboard access. Mobile reads the clipboard through its own
+# foreground-only APIs, so arboard is not built there.
+[target.'cfg(any(target_os = "windows", target_os = "macos", target_os = "linux"))'.dependencies]
+arboard = "3"
+
+# Needed to honour "skip passwords & sensitive copies": the concealed-clipboard
+# formats and the owning process are both Win32-only concepts.
+# Already in the tree through arboard; named here for the concealed-copy checks
+# arboard does not expose.
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2 = "0.6"
+objc2-foundation = { version = "0.3", default-features = false, features = ["std", "NSArray", "NSString", "NSURL"] }
+objc2-app-kit = { version = "0.3", default-features = false, features = [
+    "std",
+    "NSPasteboard",
+    "NSRunningApplication",
+    "NSWorkspace",
+] }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+x11rb = "0.13"
+
+[target.'cfg(windows)'.dependencies]
+clipboard-win = "5"
+windows-sys = { version = "0.61", features = [
+    "Win32_Foundation",
+    "Win32_System_Threading",
+    "Win32_UI_WindowsAndMessaging",
+] }
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["rt-multi-thread", "macros", "time"] }
+# So the examples surface core's log output; the app uses tauri-plugin-log.
+env_logger = "0.11"

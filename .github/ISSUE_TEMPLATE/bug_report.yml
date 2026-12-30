@@ -1,0 +1,39 @@
+name: Bug report
+description: Something doesn't work as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. For a **security** issue, please don't use this form; follow SECURITY.md instead.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Copy a link on Windows
+        2. ...
+  - type: input
+    id: version
+    attributes:
+      label: Copycat version
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: textarea
+    id: devices
+    attributes:
+      label: Devices involved
+      description: OS and version of each device, and which one sent or received.
+      placeholder: |
+        Sender: Windows 11 24H2
+        Receiver: Android 14 (Samsung One UI 6.1)
+    validations:
+      required: true

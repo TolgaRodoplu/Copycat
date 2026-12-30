@@ -1,0 +1,17 @@
+[workspace]
+members = ["core", "app/src-tauri"]
+resolver = "2"
+
+[workspace.package]
+version = "0.2.0"
+edition = "2021"
+license = "MIT"
+
+[workspace.dependencies]
+anyhow = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time", "io-util"] }
+# One logging facade across the workspace: Tauri's log plugin captures this,
+# so core diagnostics show up in the app's log instead of vanishing.
+log = "0.4"
